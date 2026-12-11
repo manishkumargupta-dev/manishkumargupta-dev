@@ -13,7 +13,6 @@
 - **[NEWSAPP](https://github.com/manishkumargupta-dev/NEWSAPP):** news app built with TypeScript
 - **Y2Y:** social platform with real-time chat (SignalR)
 - **Chatbot:** support assistant with query analytics dashboard
-- **FastFood:** ASP.NET Core MVC with Identity and role-based login
 
 ## Contact
 - LinkedIn: [linkedin.com/in/manishkumargupta-dev](https://www.linkedin.com/in/manishkumargupta-dev/)
