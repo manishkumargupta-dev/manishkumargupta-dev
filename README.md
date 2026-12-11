@@ -11,8 +11,6 @@
 ## Projects
 - **[FastFood](https://github.com/manishkumargupta-dev/FastFood):** ASP.NET Core MVC with Identity and role-based login
 - **[NEWSAPP](https://github.com/manishkumargupta-dev/NEWSAPP):** news app built with TypeScript
-- **Y2Y:** social platform with real-time chat (SignalR)
-- **Chatbot:** support assistant with query analytics dashboard
 
 ## Contact
 - LinkedIn: [linkedin.com/in/manishkumargupta-dev](https://www.linkedin.com/in/manishkumargupta-dev/)
