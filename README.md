@@ -16,5 +16,5 @@
 - **FastFood:** ASP.NET Core MVC with Identity and role-based login
 
 ## Contact
-- LinkedIn: linkedin.com/in/manishkumargupta-dev
+- LinkedIn: [linkedin.com/in/manishkumargupta-dev](https://www.linkedin.com/in/manishkumargupta-dev/)
 - Email: mkgupta.dev@gmail.com
